@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ركن القهوة - الحجز</title>
+  <meta name="description" content="حجز ترابيزة في ركن القهوة.">
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="index.html">ركن القهوة</a>
+      <button class="burger" type="button">القائمة</button>
+      <nav>
+        <a href="index.html">الرئيسية</a>
+        <a href="menu.html">المنيو</a>
+        <a href="about.html">عنا</a>
+        <a class="active" href="reservations.html">الحجز</a>
+        <a href="contact.html">تواصل</a>
+      </nav>
+      <a href="menu.html#cartBox">السلة (<span id="cartCount">0</span>)</a>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <h1>احجز ترابيزة</h1>
+    <form id="bookForm" class="box" novalidate>
+      <div class="row">
+        <label for="bName">الاسم</label>
+        <input id="bName" type="text">
+        <div id="nameErr" class="err"></div>
+      </div>
+      <div class="row">
+        <label for="bMail">الإيميل</label>
+        <input id="bMail" type="email">
+        <div id="mailErr" class="err"></div>
+      </div>
+      <div class="row">
+        <label for="bDate">اليوم</label>
+        <input id="bDate" type="date">
+        <div id="dateErr" class="err"></div>
+      </div>
+      <button class="btn" type="submit">تأكيد</button>
+      <div id="bookOk" class="ok"></div>
+    </form>
+  </main>
+
+  <footer>
+    <div class="wrap">ركن القهوة — يوميًا 8 ص إلى 12 ص</div>
+  </footer>
+  <script src="js/app.js"></script>
+</body>
+</html>
